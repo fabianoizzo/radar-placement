@@ -1,5 +1,5 @@
 {
- "generato": "2026-11-30T14:31:54+00:00",
+ "generato": "2026-12-01T21:58:51+00:00",
  "giorni_max": 14,
  "profili": [
   "goplc7rq22pns52ptbl0",
@@ -82,6 +82,102 @@
   },
   {
    "profiloId": "java-junior",
+   "adzunaId": "5985167928",
+   "titolo": "Junior Java Developer (m/w/d)",
+   "azienda": "DIS AG Germany",
+   "citta": "Äußere Neustadt, Dresden",
+   "paese": "Germania",
+   "pubblicato": "2026-12-01",
+   "url": "https://www.adzuna.de/details/5985167928?utm_medium=api&utm_source=76bb5840",
+   "contratto": "",
+   "descrizione": "Du entwickelst moderne Software und möchtest deine Java-Kenntnisse in spannenden Digitalisierungsprojekten einsetzen? Als Java Entwickler (m/w/d) arbeitest du in Dresden in kleinen, technisch geprägten Teams und gestaltest Lösungen von der Idee bis zum Rollout. Die DIS AG eröffnet dir dabei den Zugang zu einem international führenden Prüfdienstleister. Aufgaben Du entwickelst sauberen und effizien"
+  },
+  {
+   "profiloId": "java-junior",
+   "adzunaId": "5983975809",
+   "titolo": "Junior-Java-Developer (m/w/d) in Direktvermittlung",
+   "azienda": "RADAS Jobbörse & Personalvermittlung GmbH",
+   "citta": "Anderten, Hannover",
+   "paese": "Germania",
+   "pubblicato": "2026-12-01",
+   "url": "https://www.adzuna.de/details/5983975809?utm_medium=api&utm_source=76bb5840",
+   "contratto": "",
+   "descrizione": "DIREKTVERMITTLUNG in Festanstellung (keine Zeitarbeit) / Vermittlungsgutscheine (AVGS) werden akzeptiert Bei Fragen einfach unverbindlich anrufen: 03048479484 oder einen Rückruf vereinbaren: https://radas.de/ Ihre Aufgaben: Implementierung von Programmiersprachen Realisierung von komplexen Datenmodellen Kontrolle der Datenbanksysteme Konzeption, Programmierung von Datenbankanwendungen und Wartung "
+  },
+  {
+   "profiloId": "java-junior",
+   "adzunaId": "5983265840",
+   "titolo": "Junior Java Developer (m/w/d) - Anwendungsentwicklung, Ingenieur",
+   "azienda": "Senacor",
+   "citta": "Frankfurt am Main, Hessen",
+   "paese": "Germania",
+   "pubblicato": "2026-11-30",
+   "url": "https://www.adzuna.de/details/5983265840?utm_medium=api&utm_source=76bb5840",
+   "contratto": "",
+   "descrizione": "Über Senacor Du brennst für innovative Technologien und moderne Software? Als Developer bei Senacor schreibst du nicht nur Code – du entwickelst und integrierst geschäftskritische Anwendungen, löst komplexe technische Herausforderungen und arbeitest mit einem modernen Tech-Stack. Was uns auszeichnet? Unsere hands-on mentality! Bei Senacor zählen Coaching auf Augenhöhe, echter Teamgeist und flexibl"
+  },
+  {
+   "profiloId": "java-junior",
+   "adzunaId": "5983265841",
+   "titolo": "Junior Java Developer (m/w/d) - Anwendungsentwicklung, Ingenieur",
+   "azienda": "Senacor",
+   "citta": "Bonn, Nordrhein-Westfalen",
+   "paese": "Germania",
+   "pubblicato": "2026-11-30",
+   "url": "https://www.adzuna.de/details/5983265841?utm_medium=api&utm_source=76bb5840",
+   "contratto": "",
+   "descrizione": "Über Senacor Du brennst für innovative Technologien und moderne Software? Als Developer bei Senacor schreibst du nicht nur Code – du entwickelst und integrierst geschäftskritische Anwendungen, löst komplexe technische Herausforderungen und arbeitest mit einem modernen Tech-Stack. Was uns auszeichnet? Unsere hands-on mentality! Bei Senacor zählen Coaching auf Augenhöhe, echter Teamgeist und flexibl"
+  },
+  {
+   "profiloId": "java-junior",
+   "adzunaId": "5983265838",
+   "titolo": "Junior Java Developer (m/w/d) - Anwendungsentwicklung, Ingenieur",
+   "azienda": "Senacor",
+   "citta": "München, München (Kreis)",
+   "paese": "Germania",
+   "pubblicato": "2026-11-30",
+   "url": "https://www.adzuna.de/details/5983265838?utm_medium=api&utm_source=76bb5840",
+   "contratto": "",
+   "descrizione": "Über Senacor Du brennst für innovative Technologien und moderne Software? Als Developer bei Senacor schreibst du nicht nur Code – du entwickelst und integrierst geschäftskritische Anwendungen, löst komplexe technische Herausforderungen und arbeitest mit einem modernen Tech-Stack. Was uns auszeichnet? Unsere hands-on mentality! Bei Senacor zählen Coaching auf Augenhöhe, echter Teamgeist und flexibl"
+  },
+  {
+   "profiloId": "java-junior",
+   "adzunaId": "5983265837",
+   "titolo": "Junior Java Developer (m/w/d) - Anwendungsentwicklung, Ingenieur",
+   "azienda": "Senacor",
+   "citta": "Nürnberg, Bayern",
+   "paese": "Germania",
+   "pubblicato": "2026-11-30",
+   "url": "https://www.adzuna.de/details/5983265837?utm_medium=api&utm_source=76bb5840",
+   "contratto": "",
+   "descrizione": "Über Senacor Du brennst für innovative Technologien und moderne Software? Als Developer bei Senacor schreibst du nicht nur Code – du entwickelst und integrierst geschäftskritische Anwendungen, löst komplexe technische Herausforderungen und arbeitest mit einem modernen Tech-Stack. Was uns auszeichnet? Unsere hands-on mentality! Bei Senacor zählen Coaching auf Augenhöhe, echter Teamgeist und flexibl"
+  },
+  {
+   "profiloId": "java-junior",
+   "adzunaId": "5983265842",
+   "titolo": "Junior Java Developer (m/w/d) - Anwendungsentwicklung, Ingenieur",
+   "azienda": "Senacor",
+   "citta": "Berlin, Deutschland",
+   "paese": "Germania",
+   "pubblicato": "2026-11-30",
+   "url": "https://www.adzuna.de/details/5983265842?utm_medium=api&utm_source=76bb5840",
+   "contratto": "",
+   "descrizione": "Über Senacor Du brennst für innovative Technologien und moderne Software? Als Developer bei Senacor schreibst du nicht nur Code – du entwickelst und integrierst geschäftskritische Anwendungen, löst komplexe technische Herausforderungen und arbeitest mit einem modernen Tech-Stack. Was uns auszeichnet? Unsere hands-on mentality! Bei Senacor zählen Coaching auf Augenhöhe, echter Teamgeist und flexibl"
+  },
+  {
+   "profiloId": "java-junior",
+   "adzunaId": "5983265839",
+   "titolo": "Junior Java Developer (m/w/d) - Anwendungsentwicklung, Ingenieur",
+   "azienda": "Senacor",
+   "citta": "Hamburg, Deutschland",
+   "paese": "Germania",
+   "pubblicato": "2026-11-30",
+   "url": "https://www.adzuna.de/details/5983265839?utm_medium=api&utm_source=76bb5840",
+   "contratto": "",
+   "descrizione": "Über Senacor Du brennst für innovative Technologien und moderne Software? Als Developer bei Senacor schreibst du nicht nur Code – du entwickelst und integrierst geschäftskritische Anwendungen, löst komplexe technische Herausforderungen und arbeitest mit einem modernen Tech-Stack. Was uns auszeichnet? Unsere hands-on mentality! Bei Senacor zählen Coaching auf Augenhöhe, echter Teamgeist und flexibl"
+  },
+  {
+   "profiloId": "java-junior",
    "adzunaId": "5982004175",
    "titolo": "Junior Software Developer UI | Java Frontend | Leitstellensoftware (m/w/d)",
    "azienda": "init innovation in traffic systems SE",
@@ -118,18 +214,6 @@
   },
   {
    "profiloId": "java-junior",
-   "adzunaId": "5978948632",
-   "titolo": "Senior Devops Engineer - Relocation To Strasbourg",
-   "azienda": "All European Careers",
-   "citta": "Madrid",
-   "paese": "Spagna",
-   "pubblicato": "2026-11-26",
-   "url": "https://www.adzuna.es/details/5978948632?utm_medium=api&utm_source=76bb5840",
-   "contratto": "",
-   "descrizione": "Senior DevOps Engineer - Relocation to Strasbourg Senior DevOps Engineer - Relocation to Strasbourg 3 days ago Be among the first 25 applicants For an European organization in Strasbourg, France, we are urgently looking for a Senior DevOps Engineer with hands-on infrastructure experience with OpenShift Container Platform to provide support to the deployment team, participation in troubleshooting s"
-  },
-  {
-   "profiloId": "java-junior",
    "adzunaId": "5978244355",
    "titolo": "Junior Java Developer — Platform Innovator",
    "azienda": "Denodo",
@@ -139,18 +223,6 @@
    "url": "https://www.adzuna.es/details/5978244355?utm_medium=api&utm_source=76bb5840",
    "contratto": "",
    "descrizione": "Denodo is seeking engineers for our Technology team to work as Java Developers on the Denodo Platform. You will join one of the teams responsible for developing and maintaining platform modules, with the possibility of moving to another team in the future and even becoming a team coordinator. The role involves working across diverse areas such as connectors, execution engine, query optimization, c"
-  },
-  {
-   "profiloId": "java-junior",
-   "adzunaId": "5974309542",
-   "titolo": "Junior Java Developer - Spring y Kafka | Boadilla del Monte",
-   "azienda": "GFT España",
-   "citta": "Boadilla del Monte, Madrid",
-   "paese": "Spagna",
-   "pubblicato": "2026-11-21",
-   "url": "https://www.adzuna.es/details/5974309542?utm_medium=api&utm_source=76bb5840",
-   "contratto": "",
-   "descrizione": "GFT es una compañía pionera en transformación digital. Diseñamos soluciones de negocio centradas en la inteligencia artificial (AI-Centric), modernizamos infraestructuras de TI y desarrollamos sistemas core de nueva generación para líderes del sector bancario, asegurador e industrial. En estrecha colaboración con nuestros clientes, desafiamos los límites para ayudarles a alcanzar todo su potencial"
   },
   {
    "profiloId": "java-junior",
@@ -196,9 +268,21 @@
    "citta": "Innere Stadt, Wien",
    "paese": "Austria",
    "pubblicato": "2026-11-20",
-   "url": "https://www.adzuna.at/details/5973175660?utm_medium=api&utm_source=76bb5840",
+   "url": "https://www.adzuna.at/land/ad/5973175660?se=DCGuYdLt8RGmNslK_68WuA&utm_medium=api&utm_source=76bb5840&v=3B1763D90CB087ABF94C63DA42B1D8D77D04938C",
    "contratto": "",
    "descrizione": "Du möchtest in einem kompakten, eingespielten Team an modernen Softwarelösungen arbeiten – mit echtem Gestaltungsspielraum, kurzen Entscheidungswegen und Freude an sauberem Code? Unser Kunde vergrößert sein Entwicklerteam und sucht genau dich für den Berufseinstieg oder den nächsten Karriereschritt im Backend – und wenn du Lust darauf hast, kannst du dich schrittweise auch als Fullstack Developer "
+  },
+  {
+   "profiloId": "java-junior",
+   "adzunaId": "5983569582",
+   "titolo": "Graduate / Junior Developer, Python, Linux, C#, Java - London",
+   "azienda": "Noir",
+   "citta": "Monument, Central London",
+   "paese": "Regno Unito",
+   "pubblicato": "2026-11-30",
+   "url": "https://www.adzuna.co.uk/jobs/details/5983569582?utm_medium=api&utm_source=76bb5840",
+   "contratto": "permanent",
+   "descrizione": "Graduate / Junior Developer, Python, Linux, C#, Java - London (Teck stack: Graduate / Junior Developer, Python, Linux, C#, Java, .NET 10.0, C#, J2EE, Agile, TDD, BDD, Graduate / Junior Developer) Since 2006 our client's revolutionary marketing software platform has been helping businesses all over the world to attract, engage, and delight customers by delivering inbound experiences that are releva"
   },
   {
    "profiloId": "java-junior",
@@ -208,7 +292,7 @@
    "citta": "London, UK",
    "paese": "Regno Unito",
    "pubblicato": "2026-11-30",
-   "url": "https://www.adzuna.co.uk/jobs/details/5983373009?utm_medium=api&utm_source=76bb5840",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/5983373009?se=_F-qY9Lt8RGKb89wKlslXA&utm_medium=api&utm_source=76bb5840&v=7C0735DFF50322D65A0888F8818BA9B24E952D79",
    "contratto": "",
    "descrizione": "Graduate / Junior Developer, Python, Linux, C#, Java - London (Teck stack: Graduate / Junior Developer, Python, Linux, C#, Java, .NET 10.0, C#, J2EE, Agile, TDD, BDD, Graduate / Junior Developer) Since 2006 our client's revolutionary marketing software platform has been helping businesses all over the world to attract, engage, and delight customers by delivering inbound experiences that are releva"
   },
