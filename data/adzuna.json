@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-08T14:56:28+00:00",
+ "generato": "2026-12-09T17:24:54+00:00",
  "giorni_max": 14,
  "profili": [
   "goplc7rq22pns52ptbl0",
@@ -8,18 +8,6 @@
  ],
  "errori": [],
  "risultati": [
-  {
-   "profiloId": "java-junior",
-   "adzunaId": "5994270835",
-   "titolo": "Java Backend Developer • Spring Boot & Microservizi Remote",
-   "azienda": "ProNexus",
-   "citta": "Roma, Provincia di Roma",
-   "paese": "Italia",
-   "pubblicato": "2026-12-08",
-   "url": "https://www.adzuna.it/details/5994270835?utm_medium=api&utm_source=76bb5840",
-   "contratto": "",
-   "descrizione": "Pronexus è alla ricerca di 3 Java Back End Developer (Junior/Middle) per un progetto internazionale nel settore Banking & Payments, con lavoro in full remoto. Se desidera saperne di più su questa occasione o sta pensando di candidarsi, la preghiamo di leggere le seguenti informazioni. Competenze principali: sviluppo di microservizi Java con Spring Boot, API REST e OpenAPI/Swagger; test con JUnit e"
-  },
   {
    "profiloId": "java-junior",
    "adzunaId": "5986077837",
@@ -31,18 +19,6 @@
    "url": "https://www.adzuna.it/details/5986077837?utm_medium=api&utm_source=76bb5840",
    "contratto": "",
    "descrizione": "QIBIT , divisione ICT di Gi Group S.p.A. , Agenzia per il Lavoro (Aut. Min. 26/11/04 Prot. n. 1101-SG), specializzata nella selezione, formazione, inserimento e sviluppo professionale dei profili IT per il mercato italiano Per importante System Integrator che fornisce soluzioni software per progetti in Italia e all’estero, cerchiamo un/una: JUNIOR JAVA Developer La risorsa, inserita in un team di "
-  },
-  {
-   "profiloId": "java-junior",
-   "adzunaId": "5976699399",
-   "titolo": "Java Developer with OpenShift / Remote",
-   "azienda": "Dacomat srl",
-   "citta": "Italia",
-   "paese": "Italia",
-   "pubblicato": "2026-11-24",
-   "url": "https://www.adzuna.it/details/5976699399?utm_medium=api&utm_source=76bb5840",
-   "contratto": "",
-   "descrizione": "Java Developer with OpenShift (Senior / Junior) – Hungary | Remote or Budapest (TBC) - Remoto Dacomat is looking for two Java Developers , one Senior and one Junior , with hands-on experience on Red Hat OpenShift . They will join a major international IT services company. The team develops, maintains and evolves Java applications running on OpenShift, working closely with the project team from ana"
   },
   {
    "profiloId": "java-junior",
@@ -70,30 +46,6 @@
   },
   {
    "profiloId": "java-junior",
-   "adzunaId": "5993196014",
-   "titolo": "Junior Java Developer (m/w/d) - Anwendungsentwicklung, Ingenieur",
-   "azienda": "Senacor",
-   "citta": "Berlin, Deutschland",
-   "paese": "Germania",
-   "pubblicato": "2026-12-07",
-   "url": "https://www.adzuna.de/details/5993196014?utm_medium=api&utm_source=76bb5840",
-   "contratto": "",
-   "descrizione": "Über Senacor Du brennst für innovative Technologien und moderne Software? Als Developer bei Senacor schreibst du nicht nur Code – du entwickelst und integrierst geschäftskritische Anwendungen, löst komplexe technische Herausforderungen und arbeitest mit einem modernen Tech-Stack. Was uns auszeichnet? Unsere hands-on mentality! Bei Senacor zählen Coaching auf Augenhöhe, echter Teamgeist und flexibl"
-  },
-  {
-   "profiloId": "java-junior",
-   "adzunaId": "5993196011",
-   "titolo": "Junior Java Developer (m/w/d) - Anwendungsentwicklung, Ingenieur",
-   "azienda": "Senacor",
-   "citta": "Nürnberg, Bayern",
-   "paese": "Germania",
-   "pubblicato": "2026-12-07",
-   "url": "https://www.adzuna.de/details/5993196011?utm_medium=api&utm_source=76bb5840",
-   "contratto": "",
-   "descrizione": "Über Senacor Du brennst für innovative Technologien und moderne Software? Als Developer bei Senacor schreibst du nicht nur Code – du entwickelst und integrierst geschäftskritische Anwendungen, löst komplexe technische Herausforderungen und arbeitest mit einem modernen Tech-Stack. Was uns auszeichnet? Unsere hands-on mentality! Bei Senacor zählen Coaching auf Augenhöhe, echter Teamgeist und flexibl"
-  },
-  {
-   "profiloId": "java-junior",
    "adzunaId": "5993196013",
    "titolo": "Junior Java Developer (m/w/d) - Anwendungsentwicklung, Ingenieur",
    "azienda": "Senacor",
@@ -101,6 +53,30 @@
    "paese": "Germania",
    "pubblicato": "2026-12-07",
    "url": "https://www.adzuna.de/details/5993196013?utm_medium=api&utm_source=76bb5840",
+   "contratto": "",
+   "descrizione": "Über Senacor Du brennst für innovative Technologien und moderne Software? Als Developer bei Senacor schreibst du nicht nur Code – du entwickelst und integrierst geschäftskritische Anwendungen, löst komplexe technische Herausforderungen und arbeitest mit einem modernen Tech-Stack. Was uns auszeichnet? Unsere hands-on mentality! Bei Senacor zählen Coaching auf Augenhöhe, echter Teamgeist und flexibl"
+  },
+  {
+   "profiloId": "java-junior",
+   "adzunaId": "5993196019",
+   "titolo": "Junior Java Developer (m/w/d) - Anwendungsentwicklung, Ingenieur",
+   "azienda": "Senacor",
+   "citta": "Hamburg, Deutschland",
+   "paese": "Germania",
+   "pubblicato": "2026-12-07",
+   "url": "https://www.adzuna.de/details/5993196019?utm_medium=api&utm_source=76bb5840",
+   "contratto": "",
+   "descrizione": "Über Senacor Du brennst für innovative Technologien und moderne Software? Als Developer bei Senacor schreibst du nicht nur Code – du entwickelst und integrierst geschäftskritische Anwendungen, löst komplexe technische Herausforderungen und arbeitest mit einem modernen Tech-Stack. Was uns auszeichnet? Unsere hands-on mentality! Bei Senacor zählen Coaching auf Augenhöhe, echter Teamgeist und flexibl"
+  },
+  {
+   "profiloId": "java-junior",
+   "adzunaId": "5993196014",
+   "titolo": "Junior Java Developer (m/w/d) - Anwendungsentwicklung, Ingenieur",
+   "azienda": "Senacor",
+   "citta": "Berlin, Deutschland",
+   "paese": "Germania",
+   "pubblicato": "2026-12-07",
+   "url": "https://www.adzuna.de/details/5993196014?utm_medium=api&utm_source=76bb5840",
    "contratto": "",
    "descrizione": "Über Senacor Du brennst für innovative Technologien und moderne Software? Als Developer bei Senacor schreibst du nicht nur Code – du entwickelst und integrierst geschäftskritische Anwendungen, löst komplexe technische Herausforderungen und arbeitest mit einem modernen Tech-Stack. Was uns auszeichnet? Unsere hands-on mentality! Bei Senacor zählen Coaching auf Augenhöhe, echter Teamgeist und flexibl"
   },
@@ -118,13 +94,13 @@
   },
   {
    "profiloId": "java-junior",
-   "adzunaId": "5993196019",
+   "adzunaId": "5993196011",
    "titolo": "Junior Java Developer (m/w/d) - Anwendungsentwicklung, Ingenieur",
    "azienda": "Senacor",
-   "citta": "Hamburg, Deutschland",
+   "citta": "Nürnberg, Bayern",
    "paese": "Germania",
    "pubblicato": "2026-12-07",
-   "url": "https://www.adzuna.de/details/5993196019?utm_medium=api&utm_source=76bb5840",
+   "url": "https://www.adzuna.de/details/5993196011?utm_medium=api&utm_source=76bb5840",
    "contratto": "",
    "descrizione": "Über Senacor Du brennst für innovative Technologien und moderne Software? Als Developer bei Senacor schreibst du nicht nur Code – du entwickelst und integrierst geschäftskritische Anwendungen, löst komplexe technische Herausforderungen und arbeitest mit einem modernen Tech-Stack. Was uns auszeichnet? Unsere hands-on mentality! Bei Senacor zählen Coaching auf Augenhöhe, echter Teamgeist und flexibl"
   },
@@ -184,7 +160,7 @@
    "citta": "Wien, Österreich",
    "paese": "Austria",
    "pubblicato": "2026-12-06",
-   "url": "https://www.adzuna.at/land/ad/5992586699?se=zAPZhRfz8RG_jpFzSmelKA&utm_medium=api&utm_source=76bb5840&v=CDDACC1D786E5C2467B7E78AF3769BC97A66C1FA",
+   "url": "https://www.adzuna.at/details/5992586699?utm_medium=api&utm_source=76bb5840",
    "contratto": "",
    "descrizione": "Du brennst für innovative Technologien und moderne Software? Als Developer bei Senacor schreibst du nicht nur Code – du entwickelst und integrierst geschäftskritische Anwendungen, löst komplexe technische Herausforderungen und arbeitest mit einem modernen Tech-Stack. Was uns auszeichnet? Unsere hands-on mentality! Bei Senacor zählen Coaching auf Augenhöhe, echter Teamgeist und flexible Zusammenarb"
   },
@@ -208,7 +184,7 @@
    "citta": "Wien, Österreich",
    "paese": "Austria",
    "pubblicato": "2026-12-05",
-   "url": "https://www.adzuna.at/land/ad/5991365713?se=zAPZhRfz8RG_jpFzSmelKA&utm_medium=api&utm_source=76bb5840&v=EB44562FF4212099D6A196679D8B932F2D9CD9F5",
+   "url": "https://www.adzuna.at/details/5991365713?utm_medium=api&utm_source=76bb5840",
    "contratto": "",
    "descrizione": "Du möchtest in einem kompakten, eingespielten Team an modernen Softwarelösungen arbeiten – mit echtem Gestaltungsspielraum, kurzen Entscheidungswegen und Freude an sauberem Code? Unser Kunde vergrößert sein Entwicklerteam und sucht genau dich für den Berufseinstieg oder den nächsten Karriereschritt im Backend – und wenn du Lust darauf hast, kannst du dich schrittweise auch als Fullstack Developer "
   },
@@ -235,6 +211,30 @@
    "url": "https://www.adzuna.pl/details/5985679078?utm_medium=api&utm_source=76bb5840",
    "contratto": "",
    "descrizione": "A Bachelor's or Master’s degree in a relevant IT specialization is required Fully flexible and open to working with various technological platforms and tools Strong willingness to improve programming skills and take on new IT challenges A basic understanding of object-oriented programming is a must Excellent communication, and collaboration abilities Proficiency in the English language is required"
+  },
+  {
+   "profiloId": "java-junior",
+   "adzunaId": "5996229168",
+   "titolo": "Junior Java 11 Developer",
+   "azienda": "Talent Smart",
+   "citta": "Heeley, Sheffield",
+   "paese": "Regno Unito",
+   "pubblicato": "2026-12-09",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/5996229168?se=tkB5cfXz8RGhmug4-pUxAw&utm_medium=api&utm_source=76bb5840&v=8959AF934B8084D7F0BDE5F2745B6C1884F0DB46",
+   "contratto": "contract",
+   "descrizione": "Location: Sheffield – Candidates must be locally based and able to attend the office 2 days per week. Day Rate: Up to £525 Contract: Full-time Contract About the Role We are looking for an experienced Junior Java 11 Developer to join our Developer Experience (DevX) team. You will support the development and modernisation of an existing application, helping migrate it from a third-party platform (P"
+  },
+  {
+   "profiloId": "java-junior",
+   "adzunaId": "5996044500",
+   "titolo": "Junior Java Developer",
+   "azienda": "Talent Smart",
+   "citta": "Sheffield, South Yorkshire",
+   "paese": "Regno Unito",
+   "pubblicato": "2026-12-09",
+   "url": "https://www.adzuna.co.uk/jobs/details/5996044500?utm_medium=api&utm_source=76bb5840",
+   "contratto": "contract",
+   "descrizione": "Salary: £? - ? per year Requirements: 5–7 years of commercial Java development experience Strong knowledge of Java 11 and object-oriented programming Experience with microservices architecture and RESTful APIs Knowledge of HTML5, JavaScript and Angular Experience with PostgreSQL and/or Neo4j Experience with JUnit, Mockito and automated testing Familiarity with Maven, GitHub and Agile methodologies"
   },
   {
    "profiloId": "java-junior",
@@ -268,7 +268,7 @@
    "citta": "London, UK",
    "paese": "Regno Unito",
    "pubblicato": "2026-11-30",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/5983373009?se=OC_qhxfz8RGVk9JK3pDFHg&utm_medium=api&utm_source=76bb5840&v=7C0735DFF50322D65A0888F8818BA9B24E952D79",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/5983373009?se=tkB5cfXz8RGhmug4-pUxAw&utm_medium=api&utm_source=76bb5840&v=7C0735DFF50322D65A0888F8818BA9B24E952D79",
    "contratto": "",
    "descrizione": "Graduate / Junior Developer, Python, Linux, C#, Java - London (Teck stack: Graduate / Junior Developer, Python, Linux, C#, Java, .NET 10.0, C#, J2EE, Agile, TDD, BDD, Graduate / Junior Developer) Since 2006 our client's revolutionary marketing software platform has been helping businesses all over the world to attract, engage, and delight customers by delivering inbound experiences that are releva"
   },
