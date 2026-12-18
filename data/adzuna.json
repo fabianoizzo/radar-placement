@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-17T16:57:47+00:00",
+ "generato": "2026-12-18T10:04:54+00:00",
  "giorni_max": 14,
  "profili": [
   "goplc7rq22pns52ptbl0",
@@ -118,6 +118,30 @@
   },
   {
    "profiloId": "java-junior",
+   "adzunaId": "6005530203",
+   "titolo": "Senior Java Architect & Tech Lead for Enterprise Platforms",
+   "azienda": "IT Topdogs",
+   "citta": "Nederland",
+   "paese": "Paesi Bassi",
+   "pubblicato": "2026-12-16",
+   "url": "https://www.adzuna.nl/land/ad/6005530203?se=wkMyc8r68RGlJ_Gwafq6Gw&utm_medium=api&utm_source=76bb5840&v=4EB928A8E73B43297E547F024B6CA0F8643F87D5",
+   "contratto": "",
+   "descrizione": "pIT Topdogs zoekt een senior Java-developer die technisch aanjager is bij grote, bedrijfskritische projecten voor opdrachtgevers in diverse sectoren. Je ontwerpt schaalbare Java-architecturen, stuurt technische besluitvorming aan en begeleidt junior en medior developers. /ppJe combineert Java-expertise met consultancy-skills en werkt aan security, performance en maintainability. Je werkt hands-on "
+  },
+  {
+   "profiloId": "java-junior",
+   "adzunaId": "6008822634",
+   "titolo": "Junior Java Developper",
+   "azienda": "Collège Intermutualiste National  - Nationaal Intermutualistisch College",
+   "citta": "België",
+   "paese": "Belgio",
+   "pubblicato": "2026-12-17",
+   "url": "https://www.adzuna.be/details/6008822634?utm_medium=api&utm_source=76bb5840",
+   "contratto": "",
+   "descrizione": "Nous recrutons un·e Junior Java Developer pour rejoindre l’équipe de développement du CIN. Le CIN développe et gère des projets informatiques communs avec une équipe de 60 collègues, notamment l’échange d’informations entre les mutualités et les acteurs des soins de santé (prestataires, sécurité sociale, etc.). La mission principale consiste à gérer ces flux d’information en veillant à leur dévelo"
+  },
+  {
+   "profiloId": "java-junior",
    "adzunaId": "6004154968",
    "titolo": "Senior Java Developer",
    "azienda": "Smals",
@@ -154,18 +178,6 @@
   },
   {
    "profiloId": "java-junior",
-   "adzunaId": "6007494024",
-   "titolo": "Desarrollador/a Backend Java Junior",
-   "azienda": "IRIUM - Spain",
-   "citta": "Madrid",
-   "paese": "Spagna",
-   "pubblicato": "2026-12-17",
-   "url": "https://www.adzuna.es/details/6007494024?utm_medium=api&utm_source=76bb5840",
-   "contratto": "",
-   "descrizione": "En IRIUM nos preocupamos porque no dejes de perseguir tus sueños. Prepárate para conquistar tus metas, y ten siempre presente disfrutar del camino. Buscamos un perfil Backend Java Developer (Junior) para unirse a un proyecto del sector retail en modalidad híbrida en Madrid. ¿Qué estamos buscando? Requisitos imprescindibles: Experiencia de 1 a 2 años en el perfil como desarrollador/a backend Java. "
-  },
-  {
-   "profiloId": "java-junior",
    "adzunaId": "5992633030",
    "titolo": "Junior Java Developer (m/w/d)",
    "azienda": "Senacor Technologies AG",
@@ -184,7 +196,7 @@
    "citta": "Wien, Österreich",
    "paese": "Austria",
    "pubblicato": "2026-12-06",
-   "url": "https://www.adzuna.at/details/5992586699?utm_medium=api&utm_source=76bb5840",
+   "url": "https://www.adzuna.at/land/ad/5992586699?se=Wrnqdcr68RGV0q49XM1UNA&utm_medium=api&utm_source=76bb5840&v=CDDACC1D786E5C2467B7E78AF3769BC97A66C1FA",
    "contratto": "",
    "descrizione": "Du brennst für innovative Technologien und moderne Software? Als Developer bei Senacor schreibst du nicht nur Code – du entwickelst und integrierst geschäftskritische Anwendungen, löst komplexe technische Herausforderungen und arbeitest mit einem modernen Tech-Stack. Was uns auszeichnet? Unsere hands-on mentality! Bei Senacor zählen Coaching auf Augenhöhe, echter Teamgeist und flexible Zusammenarb"
   },
@@ -208,7 +220,7 @@
    "citta": "Wien, Österreich",
    "paese": "Austria",
    "pubblicato": "2026-12-05",
-   "url": "https://www.adzuna.at/details/5991365713?utm_medium=api&utm_source=76bb5840",
+   "url": "https://www.adzuna.at/land/ad/5991365713?se=Wrnqdcr68RGV0q49XM1UNA&utm_medium=api&utm_source=76bb5840&v=EB44562FF4212099D6A196679D8B932F2D9CD9F5",
    "contratto": "",
    "descrizione": "Du möchtest in einem kompakten, eingespielten Team an modernen Softwarelösungen arbeiten – mit echtem Gestaltungsspielraum, kurzen Entscheidungswegen und Freude an sauberem Code? Unser Kunde vergrößert sein Entwicklerteam und sucht genau dich für den Berufseinstieg oder den nächsten Karriereschritt im Backend – und wenn du Lust darauf hast, kannst du dich schrittweise auch als Fullstack Developer "
   },
@@ -232,7 +244,7 @@
    "citta": "Katowice, śląskie",
    "paese": "Polonia",
    "pubblicato": "2026-12-12",
-   "url": "https://www.adzuna.pl/details/6000595637?utm_medium=api&utm_source=76bb5840",
+   "url": "https://www.adzuna.pl/land/ad/6000595637?se=stebdsr68RGlJ_Gwafq6Gw&utm_medium=api&utm_source=76bb5840&v=FFBC708EBEA2DACDFB0861E4C3F00F3901B1A70A",
    "contratto": "",
    "descrizione": "Skills and attributes for success Knack for writing clean, readable code in line with most well-known software design patterns and good practices. Eager to learn new technologies and frameworks To qualify for the role, you must have Engineering experience and/or private or student projects in Java Knack for writing clean, readable code in line with most well-known software design patterns and good"
   },
@@ -244,7 +256,7 @@
    "citta": "Warszawa, mazowieckie",
    "paese": "Polonia",
    "pubblicato": "2026-12-08",
-   "url": "https://www.adzuna.pl/details/5994080715?utm_medium=api&utm_source=76bb5840",
+   "url": "https://www.adzuna.pl/land/ad/5994080715?se=stebdsr68RGlJ_Gwafq6Gw&utm_medium=api&utm_source=76bb5840&v=E3D97C8FEF93E4E4B08C4E89A63918F937A66CD3",
    "contratto": "",
    "descrizione": "If you have competent software skills, are a team player, love challenges and you enjoy being part of this endeavor, then we are a perfect match. Your profile: Excitement for software development Degree in Informatics or comparable qualification Skilled in Object oriented programming in Java Java enterprise frameworks SQL databases Object-relational mapping Agile methods The VHV Informatyka is the"
   },
@@ -280,7 +292,7 @@
    "citta": "London, UK",
    "paese": "Regno Unito",
    "pubblicato": "2026-12-14",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6003668111?se=BA73-jr68RGNKtWZn6hbYQ&utm_medium=api&utm_source=76bb5840&v=0CE1D09AD4D6E91F82831243F1ADEE321299D1AE",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6003668111?se=8Dr0d8r68RGV0q49XM1UNA&utm_medium=api&utm_source=76bb5840&v=0CE1D09AD4D6E91F82831243F1ADEE321299D1AE",
    "contratto": "",
    "descrizione": "Graduate / Junior Developer, Python, Linux, C#, Java - London (Teck stack: Graduate / Junior Developer, Python, Linux, C#, Java, .NET 10.0, C#, J2EE, Agile, TDD, BDD, Graduate / Junior Developer) Since 2006 our client's revolutionary marketing software platform has been helping businesses all over the world to attract, engage, and delight customers by delivering inbound experiences that are releva"
   },
@@ -292,7 +304,7 @@
    "citta": "Heeley, Sheffield",
    "paese": "Regno Unito",
    "pubblicato": "2026-12-09",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/5996229168?se=BA73-jr68RGNKtWZn6hbYQ&utm_medium=api&utm_source=76bb5840&v=8959AF934B8084D7F0BDE5F2745B6C1884F0DB46",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/5996229168?se=8Dr0d8r68RGV0q49XM1UNA&utm_medium=api&utm_source=76bb5840&v=8959AF934B8084D7F0BDE5F2745B6C1884F0DB46",
    "contratto": "contract",
    "descrizione": "Location: Sheffield – Candidates must be locally based and able to attend the office 2 days per week. Day Rate: Up to £525 Contract: Full-time Contract About the Role We are looking for an experienced Junior Java 11 Developer to join our Developer Experience (DevX) team. You will support the development and modernisation of an existing application, helping migrate it from a third-party platform (P"
   }
