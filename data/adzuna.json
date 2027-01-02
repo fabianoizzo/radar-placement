@@ -1,5 +1,5 @@
 {
- "generato": "2027-01-01T11:52:56+00:00",
+ "generato": "2027-01-02T10:52:33+00:00",
  "giorni_max": 14,
  "profili": [
   "goplc7rq22pns52ptbl0",
@@ -76,7 +76,7 @@
    "citta": "Milano, Provincia di Milano",
    "paese": "Italia",
    "pubblicato": "2026-12-24",
-   "url": "https://www.adzuna.it/land/ad/6019838915?se=SlX-2dkF8hGRdehcR2n-aA&utm_medium=api&utm_source=76bb5840&v=D01D9C4CCC6D1A7C10BD7C8C10DC6B12B0D7D95D",
+   "url": "https://www.adzuna.it/details/6019838915?utm_medium=api&utm_source=76bb5840",
    "contratto": "",
    "descrizione": "Descrizione del ruolo Lavorerai su un prodotto open source con visibilità internazionale, in Java, affiancando sviluppatori esperti e contribuendo a far evolvere piattaforme usate da università, enti di ricerca e istituzioni culturali.​ Imparerai a scrivere codice pulito, mantenibile, integrato con API REST e microservizi, in un ambiente che punta sulla qualità e sulla collaborazione.​ Ti appassio"
   },
@@ -88,7 +88,7 @@
    "citta": "Milano, Provincia di Milano",
    "paese": "Italia",
    "pubblicato": "2026-12-24",
-   "url": "https://www.adzuna.it/land/ad/6019834893?se=SlX-2dkF8hGRdehcR2n-aA&utm_medium=api&utm_source=76bb5840&v=B5A0CC2678DE065850C5C10832E9D3FA85E205EE",
+   "url": "https://www.adzuna.it/details/6019834893?utm_medium=api&utm_source=76bb5840",
    "contratto": "",
    "descrizione": "Sei un Full Stack Developer e cerchi un progetto sfidante, di lungo periodo e completamente da remoto? Noi di eNetworks , società di consulenza informatica specializzata nello sviluppo software, nella Business Intelligence e nella Digital Transformation, siamo alla ricerca di Junior e Senior Full Stack Developer da coinvolgere in un progetto di sviluppo ed evoluzione di applicazioni web in contest"
   },
@@ -100,7 +100,7 @@
    "citta": "Torino, Provincia di Torino",
    "paese": "Italia",
    "pubblicato": "2026-12-22",
-   "url": "https://www.adzuna.it/land/ad/6017089182?se=SlX-2dkF8hGRdehcR2n-aA&utm_medium=api&utm_source=76bb5840&v=56AEF2ADE7AC72985E1A0429C17120B02F140F3F",
+   "url": "https://www.adzuna.it/details/6017089182?utm_medium=api&utm_source=76bb5840",
    "contratto": "",
    "descrizione": "EURIX è alla ricerca di un Java Full Stack Developer Junior con una minima esperienza nello sviluppo di soluzioni software basate su architetture a microservizi. I principali requisti sono: conoscenza della componente Back-End: Java e Spring Boot; conoscenza della componente Front-End: JavaScript e almeno uno dei principali framework di riferimento (Angular, Vue o React); conoscenza dei DB relazio"
   },
@@ -190,15 +190,39 @@
   },
   {
    "profiloId": "java-junior",
-   "adzunaId": "6009902477",
-   "titolo": "Developer",
-   "azienda": "BNP PARIBAS España",
-   "citta": "España",
-   "paese": "Spagna",
-   "pubblicato": "2026-12-18",
-   "url": "https://www.adzuna.es/land/ad/6009902477?se=EPHA3dkF8hGRdehcR2n-aA&utm_medium=api&utm_source=76bb5840&v=C9B245C94C098636F498C8DBA2B8B97B16473989",
+   "adzunaId": "6029312946",
+   "titolo": "Senior Java Architect & Tech Lead for Enterprise Platforms",
+   "azienda": "IT Topdogs",
+   "citta": "Nederland",
+   "paese": "Paesi Bassi",
+   "pubblicato": "2027-01-02",
+   "url": "https://www.adzuna.nl/land/ad/6029312946?se=zotrlpoG8hGNgcpXESgjaQ&utm_medium=api&utm_source=76bb5840&v=46EA17A4EE60E09EF636058D59B33F3B6A0077A4",
    "contratto": "",
-   "descrizione": "WHY JOIN BNP PARIBAS? We are South Europe Technologies (S.ET Iberia), the IT, Data and Operations Shared Service Center of BNP Paribas Personal Finance. We provide end-to-end solutions, including applications management, cybersecurity, and data analytics, to entities worldwide. We are BNP Paribas, a leading international bank present in 64 countries with over 178,000 professionals. As a leader in "
+   "descrizione": "pIT Topdogs zoekt een senior Java-developer die technisch aanjager is bij grote, bedrijfskritische projecten voor opdrachtgevers in diverse sectoren. Je ontwerpt schaalbare Java-architecturen, stuurt technische besluitvorming aan en begeleidt junior en medior developers. /ppJe combineert Java-expertise met consultancy-skills en werkt aan security, performance en maintainability. Je werkt hands-on "
+  },
+  {
+   "profiloId": "java-junior",
+   "adzunaId": "6028891402",
+   "titolo": "Junior Java-ontwikkelaar",
+   "azienda": "Get There",
+   "citta": "Nederland",
+   "paese": "Paesi Bassi",
+   "pubblicato": "2027-01-02",
+   "url": "https://www.adzuna.nl/land/ad/6028891402?se=zotrlpoG8hGNgcpXESgjaQ&utm_medium=api&utm_source=76bb5840&v=B526D8E32AD262219DD1283A74533A69756C6ADA",
+   "contratto": "",
+   "descrizione": "Junior Java Developer Je eerste stappen als Java developer zet je het liefst in een team waar je kunt meebouwen én veel kunt leren. Bij Get There start je met Leerlinq, ons eigen SaaS-product. Je leert van ervaren Java developers, krijgt ruimte om te experimenteren en bouwt samen met je team aan oplossingen voor klanten. Klinkt dat als een goede eerste stap? Kom kennismaken! Hoe ziet jouw werkdag "
+  },
+  {
+   "profiloId": "java-junior",
+   "adzunaId": "6028724881",
+   "titolo": "Junior Full-Stack Developer | Java, React & APIs",
+   "azienda": "Sentior, Ltd.",
+   "citta": "Nederland",
+   "paese": "Paesi Bassi",
+   "pubblicato": "2027-01-01",
+   "url": "https://www.adzuna.nl/land/ad/6028724881?se=zotrlpoG8hGNgcpXESgjaQ&utm_medium=api&utm_source=76bb5840&v=3C1BB0E629865B7D017188889DB3937A022F8D3C",
+   "contratto": "",
+   "descrizione": "pHet Ministerie van Justitie en Veiligheid zoekt een Junior Software Developer voor een opdracht van zes maanden. Je realiseert afgebakende ontwikkeltaken binnen bestaande architectuur en richtlijnen, onder begeleiding van een senior ontwikkelaar. /ppDe werkzaamheden omvatten Java-serverapplicaties, React- en JavaScript-clientapplicaties en API’s. Je schrijft tests, analyseert meldingen, documente"
   },
   {
    "profiloId": "java-junior",
@@ -208,7 +232,7 @@
    "citta": "Innere Stadt, Wien",
    "paese": "Austria",
    "pubblicato": "2026-12-20",
-   "url": "https://www.adzuna.at/land/ad/6012708499?se=8F-A3tkF8hGRdehcR2n-aA&utm_medium=api&utm_source=76bb5840&v=B397FA153FAB05FE3D3CA500A1A1FC68071B0822",
+   "url": "https://www.adzuna.at/land/ad/6012708499?se=IkSOmZoG8hGRdehcR2n-aA&utm_medium=api&utm_source=76bb5840&v=B397FA153FAB05FE3D3CA500A1A1FC68071B0822",
    "contratto": "",
    "descrizione": "Du möchtest in einem kompakten, eingespielten Team an modernen Softwarelösungen arbeiten – mit echtem Gestaltungsspielraum, kurzen Entscheidungswegen und Freude an sauberem Code? Unser Kunde vergrößert sein Entwicklerteam und sucht genau dich für den Berufseinstieg oder den nächsten Karriereschritt im Backend – und wenn du Lust darauf hast, kannst du dich schrittweise auch als Fullstack Developer "
   },
@@ -220,9 +244,33 @@
    "citta": "Wien, Österreich",
    "paese": "Austria",
    "pubblicato": "2026-12-20",
-   "url": "https://www.adzuna.at/land/ad/6012672829?se=8F-A3tkF8hGRdehcR2n-aA&utm_medium=api&utm_source=76bb5840&v=831CF0E6A534C87CBC8BE17E46A7ADBF23457322",
+   "url": "https://www.adzuna.at/land/ad/6012672829?se=IkSOmZoG8hGRdehcR2n-aA&utm_medium=api&utm_source=76bb5840&v=831CF0E6A534C87CBC8BE17E46A7ADBF23457322",
    "contratto": "",
    "descrizione": "Du möchtest in einem kompakten, eingespielten Team an modernen Softwarelösungen arbeiten – mit echtem Gestaltungsspielraum, kurzen Entscheidungswegen und Freude an sauberem Code? Unser Kunde vergrößert sein Entwicklerteam und sucht genau dich für den Berufseinstieg oder den nächsten Karriereschritt im Backend – und wenn du Lust darauf hast, kannst du dich schrittweise auch als Fullstack Developer "
+  },
+  {
+   "profiloId": "java-junior",
+   "adzunaId": "6028031755",
+   "titolo": "Java Developer",
+   "azienda": "Ant International",
+   "citta": "London, UK",
+   "paese": "Regno Unito",
+   "pubblicato": "2027-01-01",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028031755?se=mPrwm5oG8hGNgcpXESgjaQ&utm_medium=api&utm_source=76bb5840&v=BA01B8F8F311BC149EA8E317F9B2D0DC39B5108B",
+   "contratto": "",
+   "descrizione": "Introduction: We’re WorldFirst, an international payments business helping move money around the world. We became part of Ant Group in 2019, accelerating our mission to create the world’s best platform for international trade by combining WorldFirst’s products with Ant’s solutions aimed at enabling the digitalization of the modern services industry globally. We have a shared purpose ‘to make it ea"
+  },
+  {
+   "profiloId": "java-junior",
+   "adzunaId": "6028027340",
+   "titolo": "Java Developer",
+   "azienda": "WorldFirst",
+   "citta": "The City, Central London",
+   "paese": "Regno Unito",
+   "pubblicato": "2027-01-01",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6028027340?se=mPrwm5oG8hGNgcpXESgjaQ&utm_medium=api&utm_source=76bb5840&v=CC7C353AA9A133A5EAA6672A2D977CD458FCF707",
+   "contratto": "",
+   "descrizione": "Introduction: We’re WorldFirst, an international payments business helping move money around the world. We became part of Ant Group in 2019, accelerating our mission to create the world’s best platform for international trade by combining WorldFirst’s products with Ant’s solutions aimed at enabling the digitalization of the modern services industry globally. We have a shared purpose ‘to make it ea"
   },
   {
    "profiloId": "java-junior",
@@ -256,7 +304,7 @@
    "citta": "Milton Keynes, Buckinghamshire",
    "paese": "Regno Unito",
    "pubblicato": "2026-12-21",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6016095822?se=7PzG4NkF8hGRdehcR2n-aA&utm_medium=api&utm_source=76bb5840&v=616F0B7C435EAFF0FD19450AE3EB206B8762314B",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6016095822?se=mPrwm5oG8hGNgcpXESgjaQ&utm_medium=api&utm_source=76bb5840&v=616F0B7C435EAFF0FD19450AE3EB206B8762314B",
    "contratto": "",
    "descrizione": "Junior Java Developer The Opportunity I'm working with a leading organisation within the financial services sector who are looking to recruit a Junior Java Developer to join their engineering team in Milton Keynes. This is an excellent opportunity for someone with 6–12 months' hands-on Java development experience looking to build their technical skills, gain exposure to real-world applications and"
   },
